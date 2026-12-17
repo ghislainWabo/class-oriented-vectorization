@@ -1,0 +1,47 @@
+# Liens et emplacements des jeux de données (aucune donnée versionnée).
+# source : kaggle | url | manual
+
+nigham:
+  source: kaggle
+  kaggle_id: jsrshivam/job-recommendation-case-study
+  url: https://www.kaggle.com/jsrshivam/job-recommendation-case-study
+  raw_dir: data/raw/nigham
+  processed: data/processed/nigham.csv
+
+monster:
+  source: manual
+  url: https://www.monster.fr/
+  note: "Collecté par les auteurs, disponible sur demande (ghislain.wabo@facsciences-uy1.cm)."
+  raw_dir: data/raw/monster
+  processed: data/processed/monster.csv
+
+minajobs:
+  source: manual
+  url: http://minajobs.net
+  note: "Collecté par les auteurs, disponible sur demande."
+  raw_dir: data/raw/minajobs
+  processed: data/processed/minajobs.csv
+
+webkb:
+  source: manual
+  url: http://www.cs.cmu.edu/afs/cs.cmu.edu/project/theo-20/www/data/
+  raw_dir: data/raw/webkb
+  processed: data/processed/webkb.csv
+
+re17:
+  source: manual
+  note: "PROMISE NFR (625 exigences, RE'17 Data Challenge)."
+  raw_dir: data/raw/re17
+  processed: data/processed/re17.csv
+
+wap:
+  source: manual
+  note: "Jeux de données de CLUTO (Karypis)."
+  raw_dir: data/raw/wap
+  processed: data/processed/wap.csv
+
+kla:
+  source: manual
+  note: "Jeux de données de CLUTO (Karypis), k1a."
+  raw_dir: data/raw/kla
+  processed: data/processed/kla.csv

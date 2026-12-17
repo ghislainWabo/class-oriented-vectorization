@@ -1,0 +1,31 @@
+# Données : jamais versionnées (voir DATASETS.md)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.zip
+*.tsv
+*.tokens.pkl
+
+# Résultats et modèles
+results/
+*.model
+*.keras
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+kaggle.json
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store

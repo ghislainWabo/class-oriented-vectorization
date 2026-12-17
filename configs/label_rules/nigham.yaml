@@ -1,0 +1,13 @@
+# Étiquetage APPROXIMATIF par expressions régulières sur le titre.
+# Les auteurs ont étiqueté à la main ; ajustez ces règles à vos besoins.
+# Évaluation dans l'ordre : la première classe qui correspond gagne.
+# Les offres sans correspondance sont écartées.
+column: Title
+classes:
+  IT_security:          ['\bsecurity\b', '\bcyber', '\binfosec\b', '\bpenetration\b']
+  Network_administrator: ['\bnetwork (admin|administrator|engineer)\b', '\bsys(tem)? ?admin']
+  Community_manager:    ['\bcommunity manager\b', '\bsocial media\b']
+  Digital_marketing:    ['\bdigital marketing\b', '\bseo\b', '\bsem\b', '\bonline marketing\b', '\be-?marketing\b']
+  Designer:             ['\bdesigner\b', '\bui\b', '\bux\b', '\bgraphic\b']
+  Computer_maintenance: ['\bhelp ?desk\b', '\bdesktop support\b', '\bit support\b', '\bpc (support|technician)\b', '\bcomputer technician\b']
+  Developer:            ['\bdeveloper\b', '\bprogrammer\b', '\bsoftware engineer\b', '\bjava\b', '\.net\b', '\bphp\b', '\bpython\b']

@@ -1,0 +1,35 @@
+# Grille complète de l'article (§2.3.2)
+seed: 42
+test_size: 0.3
+
+preprocessing:
+  stem_language: english          # english | french ... (SnowballStemmer)
+  stopword_languages: [english, french]
+  min_token_len: 2
+
+grid:
+  K: [100, 300, 500, 1000, 1300, 1500, 2000, 2300, 2500, 3000]
+  P: [10, 30, 50, 100, 300, 500, 1000, 1500, 2000, 3000]
+  e: [1, 2, 3]
+
+strategies: [basic, oc, zipf, owdc]
+techniques: [tfidf, d2v]
+models: [dt, nb, svm, tfm]
+top_n: [5, 10, 50]
+owdc_variant: dispersion          # dispersion | eq7
+
+doc2vec:
+  dm: 0            # 0 = DBOW, 1 = DM
+  epochs: 20
+  window: 5
+  min_count: 1
+  workers: 4       # 1 pour une reproductibilité stricte
+
+tfm:
+  patch_size: 16
+  d_model: 64
+  num_heads: 4
+  ff_dim: 128
+  dropout: 0.1
+  epochs: 40
+  batch_size: 32

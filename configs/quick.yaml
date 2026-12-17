@@ -1,0 +1,22 @@
+# Grille réduite pour tester la chaîne rapidement
+seed: 42
+test_size: 0.3
+
+preprocessing:
+  stem_language: english
+  stopword_languages: [english, french]
+  min_token_len: 2
+
+grid:
+  K: [500, 1500]
+  P: [100, 1000]
+  e: [1]
+
+strategies: [basic, oc, zipf, owdc]
+techniques: [tfidf]
+models: [dt, nb, svm]
+top_n: [5, 10, 50]
+owdc_variant: dispersion
+
+doc2vec: {dm: 0, epochs: 10, window: 5, min_count: 1, workers: 4}
+tfm: {patch_size: 16, d_model: 64, num_heads: 4, ff_dim: 128, dropout: 0.1, epochs: 10, batch_size: 32}
